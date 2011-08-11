@@ -2,7 +2,7 @@
 
 CL-HMM depends on the following systems. Download them and load them with asdf.
 
- * jmc.cl.utils
+ * [jmc.cl.utils](https://github.com/jmcejuela/jmc.cl.utils)
 
 # Actual Installation
 
